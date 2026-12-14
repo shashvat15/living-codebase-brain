@@ -2,6 +2,8 @@
 
 **A live code knowledge graph for change-impact and risk analysis.**
 
+*By [Kishore Shashvat](https://github.com/shashvat15)*
+
 A Neo4j graph built from JVM bytecode — application classes *and* every dependency JAR —
 exposed to an LLM that writes its own Cypher. Answers "what breaks if I change this?"
 with a traversable path and a citable line number, at roughly a tenth of the token cost
@@ -1201,3 +1203,9 @@ lcb/risk.py                       risk scoring over application methods
 lcb/backtest.py                   historical back-test of the risk score
 out/risk/scores.json              full risk ranking output
 ```
+
+---
+
+## Author
+
+**Kishore Shashvat** ([@shashvat15](https://github.com/shashvat15))
